@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LUMIÈRE | Fine Dining Restaurant</title>
+
+    <meta name="description" content="Experience fine dining, delicious food and unforgettable moments at Lumière Restaurant.">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="logo">LUMIÈRE<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <nav id="navMenu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Our Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#reservation" class="nav-btn">Book a Table</a>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">WELCOME TO LUMIÈRE</p>
+
+            <h1>Where Every Meal Becomes A <span>Memory.</span></h1>
+
+            <p class="hero-text">
+                Discover exceptional flavours, beautiful moments
+                and unforgettable dining experiences.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#menu" class="btn primary-btn">Explore Menu ↗</a>
+                <a href="#reservation" class="btn secondary-btn">Book a Table</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+        <div class="section-heading">
+            <p class="eyebrow">OUR STORY</p>
+            <h2>A Taste of <span>Elegance</span></h2>
+        </div>
+
+        <p>
+            At Lumière, we believe great food brings people together.
+            Our restaurant concept combines fresh ingredients,
+            creative cooking and a welcoming atmosphere.
+        </p>
+    </section>
+
+    
+<!-- MENU -->
+<section class="menu-section section" id="menu">
+
+    <div class="section-heading">
+        <p class="eyebrow">DISCOVER OUR MENU</p>
+        <h2>Signature <span>Dishes</span></h2>
+    </div>
+
+    <!-- MENU FILTERS -->
+    <div class="menu-filters">
+        <button class="menu-filter-btn active" data-filter="all">All Items</button>
+        <button class="menu-filter-btn" data-filter="starter">Starters</button>
+        <button class="menu-filter-btn" data-filter="main">Main Course</button>
+        <button class="menu-filter-btn" data-filter="dessert">Desserts</button>
+        <button class="menu-filter-btn" data-filter="drinks">Drinks</button>
+    </div>
+
+    <div class="menu-grid">
+
+        <article class="menu-card" data-category="main">
+            <div class="food-image food-one"></div>
+            <div class="food-info">
+                <h3>Classic Pasta</h3>
+                <p>Creamy pasta with herbs and fresh ingredients.</p>
+                <strong>₹299</strong>
+            </div>
+        </article>
+
+<!-- STARTER CARD -->
+<article class="menu-card" data-category="starter">
+    <div class="food-image food-four"></div>
+    <div class="food-info">
+        <h3>Crispy Bruschetta</h3>
+        <p>Toasted bread with fresh tomatoes and herbs.</p>
+        <strong>₹179</strong>
+    </div>
+</article>
+
+<!-- DRINKS CARD -->
+<article class="menu-card" data-category="drinks">
+    <div class="food-image food-five"></div>
+    <div class="food-info">
+        <h3>Fresh Mocktail</h3>
+        <p>A refreshing blend of citrus and fresh flavours.</p>
+        <strong>₹149</strong>
+    </div>
+</article>
+
+<!-- GARLIC BREAD CARD -->
+<article class="menu-card" data-category="starter">
+    <div class="food-image food-six"></div>
+    <div class="food-info">
+        <h3>Classic Garlic Bread</h3>
+        <p>Freshly baked bread with garlic butter and herbs.</p>
+        <strong>₹159</strong>
+    </div>
+</article>
+
+
+
+        <article class="menu-card" data-category="main">
+            <div class="food-image food-two"></div>
+            <div class="food-info">
+                <h3>Italian Pizza</h3>
+                <p>Freshly baked pizza with delicious toppings.</p>
+                <strong>₹349</strong>
+            </div>
+        </article>
+
+        <article class="menu-card" data-category="dessert">
+            <div class="food-image food-three"></div>
+            <div class="food-info">
+                <h3>Special Dessert</h3>
+                <p>A sweet and delightful finishing experience.</p>
+                <strong>₹199</strong>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+    <!-- GALLERY -->
+    <section class="gallery section" id="gallery">
+        <div class="section-heading">
+            <p class="eyebrow">OUR EXPERIENCE</p>
+            <h2>Food & <span>Ambience</span></h2>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item gallery-one"></div>
+            <div class="gallery-item gallery-two"></div>
+            <div class="gallery-item gallery-three"></div>
+        </div>
+    </section>
+    <!-- TESTIMONIALS -->
+<section class="testimonials section" id="reviews">
+
+    <div class="section-heading">
+        <p class="eyebrow">SAMPLE FEEDBACK</p>
+        <h2>What Guests <span>Say</span></h2>
+    </div>
+
+    <div class="review-grid">
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Beautiful ambience and a wonderful dining experience."</p>
+            <h3>Alex Morgan</h3>
+            <span>Sample Guest</span>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Delicious food, elegant presentation and great service."</p>
+            <h3>Sarah Wilson</h3>
+            <span>Sample Guest</span>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"A lovely place for a memorable evening."</p>
+            <h3>Daniel Smith</h3>
+            <span>Sample Guest</span>
+        </div>
+
+    </div>
+</section>
+
+    <!-- RESERVATION -->
+    <section class="reservation section" id="reservation">
+        <div class="section-heading">
+            <p class="eyebrow">YOUR TABLE AWAITS</p>
+            <h2>Book Your <span>Experience</span></h2>
+        </div>
+
+        
+<form class="reservation-form" id="reservationForm">
+
+    <input
+        type="text"
+        name="from_name"
+        placeholder="Your Name"
+        required
+    >
+
+    <input
+        type="email"
+        name="reply_to"
+        placeholder="Your Email"
+        required
+    >
+
+    <input
+        type="date"
+        name="reservation_date"
+        required
+    >
+
+    <input
+        type="time"
+        name="reservation_time"
+        required
+    >
+
+    <input
+        type="number"
+        name="guests"
+        placeholder="Number of Guests"
+        min="1"
+        required
+    >
+
+    <input type="hidden" name="website" value="LUMIÈRE Restaurant">
+
+    <input type="hidden" name="subject" value="New Restaurant Reservation">
+
+    <input type="hidden" name="message" value="New table reservation request.">
+
+    <button type="submit" class="btn primary-btn">
+        Request Reservation ↗
+    </button>
+
+    <p id="reservationStatus"></p>
+
+</form>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+        <div class="section-heading">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h2>Let's <span>Connect</span></h2>
+        </div>
+
+        <p>Have a question? We'd love to hear from you.</p>
+        <a href="#reservation" class="btn primary-btn">
+            Reserve Your Table ↗
+        </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="#home" class="logo">LUMIÈRE<span>.</span></a>
+        <p>Concept Restaurant Website</p>
+        <p>© <span id="year"></span> LUMIÈRE. All Rights Reserved.</p>
+    </footer>
+
+    <button id="backToTop" aria-label="Back to top">↑</button>
+    <div class="cursor-glow"></div>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+<!-- LOADING SCREEN -->
+<div class="loader" id="loader">
+    <h1>LUMIÈRE<span>.</span></h1>
+    <p>AN EXPERIENCE OF TASTE</p>
+</div>
+</html>
